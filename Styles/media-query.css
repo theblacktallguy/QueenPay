@@ -1,0 +1,260 @@
+@media (max-width:900px) {
+    
+
+    /* background-image */
+    #parallax{
+        width: 100vw;
+        overflow-x: hidden;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+
+    }
+    /* header-styles */
+    .header{
+        width: 100%;
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    .header>.column-wrapper{
+        justify-content: space-between;
+        width: 100vw;
+    }
+    .column-wrapper>.center-column>.company-description {
+        display: none;
+    }
+
+    .header>.column-wrapper>.right-column-grid>.right-header{
+        display: grid;
+        padding: 10px;
+    }
+
+    .header>.column-wrapper>.right-column-grid>.phone-wrapper{
+        display: none;
+    }
+
+    /* hero-section */
+
+    .hero-section{
+        width: 100%;
+        padding: 0;
+    }
+    .caption{
+        width: 150px;
+        font-size: 0.7em;
+        height: 45px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .hero-section>.inline-parallax-text>.top-heading{
+        width: 360px;
+        padding: 10px;
+        font-size: 0.5em;
+        position: relative;
+        left: 3%;
+    }
+    .hero-section>.inline-parallax-text>.bottom-heading{
+        width: 290px;
+        font-size: 0.5em;position: relative;
+        left: 3%;
+    }
+
+    /* our-service-section */
+
+    .service-section-wrapper{
+        width: 100%;
+        height: fit-content;
+    }
+    .service-section-wrapper h1{
+        font-size: 2em;
+    }
+    .service-section-wrapper>.services-highlight {
+        display: grid;
+
+    }
+
+    /* about-section-styles */
+
+    .about-section-wrapper{
+        width: 100%;
+        height: fit-content;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .about-section-wrapper>.about-column-wrapper{
+        width: 100%;
+        height: 100%;
+        gap: 20px;
+    }
+    .about-section-wrapper>.about-column-wrapper>.about-heading {
+        width: 350px;
+        height: 40px;
+        font-size: 0.6em;
+        padding: 5px;
+    }
+    .about-section-wrapper>.about-column-wrapper>.about-icon-wrapper{
+        height: fit-content;
+        width: 90%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    .about-section-wrapper>.about-column-wrapper>.about-icon-wrapper>.columns{
+        width: 100%;
+        height: 340px;
+        gap: 0;
+        padding: 15px;
+    }
+    .about-section-wrapper>.about-column-wrapper>.about-icon-wrapper>.columns i{
+        font-size: 1.5em;
+        padding: 5px;
+        position: relative;
+        top: -25%;
+
+    }
+    .about-section-wrapper>.about-column-wrapper>.about-icon-wrapper>.columns h3{
+        font-size: 1em;
+        padding: 5px;
+        margin-top: 0;
+        position: relative;
+        top: -40%;
+    }
+    .about-section-wrapper>.about-column-wrapper>.about-icon-wrapper>.columns ul{
+        font-size: 0.7em;
+        margin: 0;
+        padding: 5px;
+        letter-spacing: 0;
+        line-height: 18px;
+        text-align: center;
+        position: relative;
+        top: -35%;
+    }
+    .about-text-wrapper{
+        width: 100%;
+        height: fit-content;
+        padding: 0 0 20px 0;
+    }
+    .about-text-wrapper>.about-text{
+        width: 90%;
+    }
+    .about-text-wrapper>.about-text p{
+        font-size: 1em;
+        font-weight: 600;
+        letter-spacing: 1px;
+        padding: 30px;
+    }
+    .about-text-wrapper> #learn-more-btn{
+        width: 65px;
+        height: 50px;
+        font-size: 0.8em;
+    }
+
+    /* fppter-styles */
+
+    .footer-wrapper{
+        width: 100%;
+        height: 100%;
+        padding: 20px 0 20px 0;
+    }
+    .footer-wrapper>.footer-container{
+        width: 90%;
+        height: 500px;
+        gap: 0;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto auto;
+        gap: 10px;
+        font-size: 0.7em;
+
+    }
+    .footer-wrapper>.footer-container>.col-1> .ft-logo img{
+        width: 70px;
+        height: 70px;
+    }
+    .footer-wrapper>.footer-container>.col-1{
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: center;
+        height: 40px;
+        width: 90%;
+        padding: 25px;
+    }
+    .footer-wrapper>.footer-container>.col-1 h3{
+        /* display: none; */
+        width: 80%;
+    }
+    .footer-wrapper>.footer-container>.col-2{
+       width: 100%;
+       padding: 0 100px 25px 0;
+       height: 315px;
+       padding: 0 0 19px 25px;
+
+    }
+    .footer-wrapper>.footer-container>.col-3{
+        width: 80%;
+        height: 325px;
+        gap: 0;
+        padding: 0 5px 0 5px;
+    }
+    .footer-wrapper>.footer-container>.col-3>.class-icon{
+       height: 40px;
+       width: 70%;
+       padding: 0 0 0 30px;
+       
+    }
+    .footer-wrapper>.footer-container>.col-3>.class-icon #icon{
+        height: 36px;
+        margin-top: -20px;
+        margin-bottom: 15px;
+        width: 90%;
+        position: relative;
+        left: -16%;
+       font-size: 0.8rem;
+
+    }
+    .footer-wrapper>.footer-container>.col-3>.class-icon lord-icon{
+        width: 30px !important;
+    }
+    .footer-wrapper>.footer-container h1{
+        font-size: 0.8rem;
+        height: 30px;
+        text-align: center;
+
+    }
+    .footer-wrapper>.footer-container>.col-3>.class-icon p{
+        font-size: 0.8em;
+    }
+
+    .footer-wrapper>.footer-container>.col-3>.class-icon p:hover{
+        letter-spacing: 0 ;
+    }
+    .footer-wrapper > .copywright-wrapper {
+        font-size: 0.5em;
+    }
+
+    .prev-btn, .next-btn {
+        display: none;
+    }
+
+    .contact-grid-wrapper{
+        width: 100%;
+        grid-template-columns: 1fr;
+        padding: 50px;
+    }
+    .form input{
+        padding: 1.5rem 0rem;
+    }
+    .form textarea{
+        padding: 1.5rem 0rem;
+    }
+
+    .company-metadata-sidebar-wrapper .logo img{
+        width: 24%;
+    }
+
+
+}
+
+
+

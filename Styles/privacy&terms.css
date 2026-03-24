@@ -1,0 +1,42 @@
+/* Wrapper styling */
+.privacy-terms-wrapper {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.6;
+    font-family: "Lora", serif;
+    color: #333;
+}
+
+/* Section titles */
+.privacy-terms-wrapper h1 {
+    font-size: 2em;
+    color: #001f3f;
+    margin-bottom: 10px;
+}
+
+.privacy-terms-wrapper h2 {
+    font-size: 1.3em;
+    color: #d4af37;
+    margin-top: 20px;
+}
+
+/* Paragraph spacing */
+.privacy-terms-wrapper p {
+    margin-bottom: 15px;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 900px) {
+    .privacy-terms-wrapper {
+        padding: 15px;
+    }
+
+    .privacy-terms-wrapper h1 {
+        font-size: 1.5em;
+    }
+
+    .privacy-terms-wrapper h2 {
+        font-size: 1.1em;
+    }
+}

@@ -1,0 +1,104 @@
+/* header-stles */
+
+.header{
+    height: 150px;
+}
+
+/* left-column-styles */
+.header>.column-wrapper>.left-column{
+    width: 100%;
+    padding-left: 25px;
+
+}
+
+
+/* center-column-style */
+.header>.column-wrapper{
+    width: 100%;
+    height: 100%;
+    background-color: #001f3f;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header>.column-wrapper>.center-column{
+    display: grid;
+    grid-template-columns: 1fr;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+}
+.header>.column-wrapper>.center-column img{
+    height: 100px;
+    width: 100px;
+}
+.column-wrapper>.center-column>.company-description {
+    margin-top: -30px;
+    width: 450px;
+    padding-left: 15px;
+    font-family: "Lora", serif;
+    font-size: 0.8em;
+    text-align: center;
+}
+
+
+
+/* Right-column-styles */
+.header>.column-wrapper>.right-column-grid{
+    display: grid;
+    grid-gap: 15px;
+    place-items: flex-end;
+    width: 100%;
+    padding-left: 25px;
+}
+
+.header>.column-wrapper>.right-column-grid>.right-header{
+    display: flex;
+    gap: 10px;
+    margin-right: 15px;
+}
+
+.header>.column-wrapper>.right-column-grid>.right-header a{
+    background-color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    color: #001f3f;
+    text-decoration:none;
+    padding: 5px;
+    border-radius: 5px;
+    font-family: "Sora", sans-serif;
+    transition: 0.5s;
+    width: 70px;
+    text-align: center;
+}
+
+
+.header>.column-wrapper>.right-column-grid>.phone-wrapper{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 0.8em;
+    margin: 10px 8px 0 0;
+    width:200px;
+}
+.header>.column-wrapper>.right-column-grid>.phone-wrapper a{
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+/* Header-hover */
+.header>.column-wrapper>.left-column #menu:hover{
+    color: #d4af37;
+}
+
+.header>.column-wrapper>.right-column-grid>.right-header a:hover{
+    background-color: #d4af37;
+    color: #001f3f;
+    transform: rotate(5deg);
+}
+.header>.column-wrapper>.right-column-grid>.phone-wrapper a:hover{
+    color: #d4af37;
+    letter-spacing: 1.2px;
+}
